@@ -34,7 +34,7 @@ Pour pouvoir exécuter certains contrôles, cet outil se connecte sur la base de
 Cet outil peut être lancé :
 * via IntelliJ en faisant un clique droit sur le fichier ```livraison-sql.txt``` puis en sélectionnant le menu Tools/Check SQL
 
-![Alt attribute text Here](attachments/IntelliJtest.PNG) 
+![Alt attribute text Here](wiki/attachments/IntelliJtest.PNG) 
 
 * via DOS en tapant la commande suivante : sqltester <chemin complet du fichier ```livraison-sql.txt```>
 
