@@ -38,7 +38,7 @@ Cet outil peut être lancé :
 
 * via DOS en tapant la commande suivante : sqltester <chemin complet du fichier ```livraison-sql.txt```>
 
-![Alt attribute text Here](attachments/Dostest.PNG) 
+![Alt attribute text Here](wiki/attachments/Dostest.PNG) 
 
 ## Changelog
 
