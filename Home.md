@@ -5,30 +5,30 @@ Pour pouvoir exécuter certains contrôles, cet outil se connecte sur la base de
 
 ### Contrôles
 * Sybase
-**** Contrôle que les scripts spécifiés dans le fichier sont bien présents dans l'arborescence
-**** Contrôle que le fichier ```grant.sql``` ne contient pas de "grant all" ni de "grant to public"
-**** Contrôle que si le fichier contient des scripts de tables, de vues ou de procédures, le fichier ```grant.sql``` contient au moins un grant sur ces objets
-**** Contrôle que si le fichier contient des scripts de drop de tables, de vues ou de procédures, le fichier ```grant.sql``` ne contient plus de grant sur ces objets
-**** Contrôle que si le fichier contient des scripts de tables, il existe au moins un index sur ces objets
-**** Contrôle que si le fichier contient des scripts de tables avec une colonne identity, il existe un script de gap associé
-**** Contrôle que si le fichier contient des alters de tables, les objets dépendants sont bien relivrés
-**** Exécution des scripts contenus dans le fichier
+ * Contrôle que les scripts spécifiés dans le fichier sont bien présents dans l'arborescence
+ * Contrôle que le fichier ```grant.sql``` ne contient pas de "grant all" ni de "grant to public"
+ * Contrôle que si le fichier contient des scripts de tables, de vues ou de procédures, le fichier ```grant.sql``` contient au moins un grant sur ces objets
+ * Contrôle que si le fichier contient des scripts de drop de tables, de vues ou de procédures, le fichier ```grant.sql``` ne contient plus de grant sur ces objets
+ * Contrôle que si le fichier contient des scripts de tables, il existe au moins un index sur ces objets
+ * Contrôle que si le fichier contient des scripts de tables avec une colonne identity, il existe un script de gap associé
+ * Contrôle que si le fichier contient des alters de tables, les objets dépendants sont bien relivrés
+ * Exécution des scripts contenus dans le fichier
 
 * MySQL
-**** Contrôle que les scripts spécifiés dans le fichier sont bien présents dans l'arborescence
-**** Contrôle que le fichier ```grant.sql``` ne contient pas de "grant all" ni de "grant to public"
-**** Contrôle que si le fichier contient des scripts de tables, de vues ou de procédures, le fichier ```grant.sql``` contient au moins un grant sur ces objets
-**** Contrôle que si le fichier contient des scripts de drop de tables, de vues ou de procédures, le fichier ```grant.sql``` ne contient plus de grant sur ces objets
-**** Contrôle que si le fichier contient des scripts de tables, il existe au moins un index sur ces objets
-**** Exécution des scripts contenus dans le fichier
+ * Contrôle que les scripts spécifiés dans le fichier sont bien présents dans l'arborescence
+ * Contrôle que le fichier ```grant.sql``` ne contient pas de "grant all" ni de "grant to public"
+ * Contrôle que si le fichier contient des scripts de tables, de vues ou de procédures, le fichier ```grant.sql``` contient au moins un grant sur ces objets
+ * Contrôle que si le fichier contient des scripts de drop de tables, de vues ou de procédures, le fichier ```grant.sql``` ne contient plus de grant sur ces objets
+ * Contrôle que si le fichier contient des scripts de tables, il existe au moins un index sur ces objets
+ * Exécution des scripts contenus dans le fichier
 
 * Oracle
-**** Contrôle que les scripts spécifiés dans le fichier sont bien présents dans l'arborescence
-**** Contrôle que le fichier ```grant.sql``` ne contient pas de "grant all" ni de "grant to public"
-**** Contrôle que si le fichier contient des scripts de tables, de vues ou de procédures, le fichier ```grant.sql``` contient au moins un grant sur ces objets
-**** Contrôle que si le fichier contient des scripts de drop de tables, de vues ou de procédures, le fichier ```grant.sql``` ne contient plus de grant sur ces objets
-**** Contrôle que si le fichier contient des scripts de tables, il existe au moins un index sur ces objets
-**** Exécution des scripts contenus dans le fichier
+ * Contrôle que les scripts spécifiés dans le fichier sont bien présents dans l'arborescence
+ * Contrôle que le fichier ```grant.sql``` ne contient pas de "grant all" ni de "grant to public"
+ * Contrôle que si le fichier contient des scripts de tables, de vues ou de procédures, le fichier ```grant.sql``` contient au moins un grant sur ces objets
+ * Contrôle que si le fichier contient des scripts de drop de tables, de vues ou de procédures, le fichier ```grant.sql``` ne contient plus de grant sur ces objets
+ * Contrôle que si le fichier contient des scripts de tables, il existe au moins un index sur ces objets
+ * Exécution des scripts contenus dans le fichier
 
 ### Lancement
 Cet outil peut être lancé :
