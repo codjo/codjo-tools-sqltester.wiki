@@ -1,4 +1,4 @@
-{excerpt}Outil permettant de vérifier la cohérence du fichier ```livraison-sql.txt```.{excerpt}
+Outil permettant de vérifier la cohérence du fichier ```livraison-sql.txt```.
 
 ### Fonctionnement
 Pour pouvoir exécuter certains contrôles, cet outil se connecte sur la base de développement en utilisant le paramétrage présent dans le fichier ```database.properties``` généré dans le module sql du projet à tester (my_project\my_project-sql\target\test-classes\database.properties).
@@ -41,5 +41,3 @@ Cet outil peut être lancé :
 ![Alt attribute text Here](wiki/attachments/Dostest.PNG) 
 
 ## Changelog
-
-{blog-posts:labels=codjo-sqltester|content=titles|}
